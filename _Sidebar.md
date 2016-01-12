@@ -8,8 +8,4 @@
 * [[Changing fonts]]
 * [[Custom drawables]]
 
-**API Reference**
-
-* [[Stuff]]
-
 **Known bugs and issues**
