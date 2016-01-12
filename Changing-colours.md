@@ -39,3 +39,17 @@ Or directly using a color int using
 * setAccentColor
 * setTextOnAccentColor
 * setBackgroundColor
+
+Make sure to always use the correct method based on your input parameter, otherwise the form will crash.
+A warning will be displayed if you accidentally use the wrong method.
+
+
+You can chain configuration method and configure your form during the initialisation as follow
+```
+UBFormClient client = new UBFormClient(this)
+                   .setPrimaryTextColor(Color.parseColor("#FFFFFF"))
+                   .setHintColor(Color.parseColor("#FFFFFF"))
+                   .setHeaderColor(Color.parseColor("#FF0000"))
+                   .setAccentColorRes(R.color.accent)
+                   .setBackgroundColorRes(R.color.background_color);
+```
