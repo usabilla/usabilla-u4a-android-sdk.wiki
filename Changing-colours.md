@@ -20,7 +20,8 @@ The following image displays an example of how the elements are grouped.
 All the colours can be changed using the appropriate methods made available by [[UBFormClient]].
 
 There are two way of setting a color:
-With a colour from the android resources using
+
+**With a colour from the android resources using**
 * setHeaderColorRes
 * setHeaderTextColorRes
 * setErrorColorRes
@@ -30,7 +31,7 @@ With a colour from the android resources using
 * setTextOnAccentColorRes
 * setBackgroundColorRes
 
-Or directly using a color int using
+**Or directly using a color int using**
 * setHeaderColor
 * setHeaderTextColor
 * setErrorColor
