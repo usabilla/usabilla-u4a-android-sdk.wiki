@@ -1,27 +1,27 @@
-##Colour groups
+##Color groups
 
 All the elements of the feedback from have been divided in groups based on their role in the interface.
-Changing a group colour will affect all the elements of said group.
+Changing a group color will affect all the elements of said group.
 
 The groups are and the element they affect are:
 
-1. **Primary text colour**: Changes the colour of all the main text in the form, such as titles, user input and icon colours.
-2. **Header colour**: Changes the colour of the action bar and the footer.
-3. **Header text colour**: Changes the colour of the text displayed on the element with a Header colour background.
-4. **Accent colour**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
-5. **Text on accent colour**: Changes the colour of the text displayed over elements with Accent colour background, such as selected buttons.
-6. **Hint colour**: Changes the colour of hint elements such as placeholders and text boxes.
-7. **Background colour**: Changes the colour of the background.
+1. **Primary text color**: Changes the color of all the main text in the form, such as titles, user input and icon colors.
+2. **Header color**: Changes the color of the action bar and the footer.
+3. **Header text color**: Changes the color of the text displayed on the element with a Header color background.
+4. **Accent color**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
+5. **Text on accent color**: Changes the color of the text displayed over elements with Accent color background, such as selected buttons.
+6. **Hint color**: Changes the color of hint elements such as placeholders and text boxes.
+7. **Background color**: Changes the color of the background.
 
 The following image displays an example of how the elements are grouped.
 
 
-## Changing the colours
-All the colours can be changed using the appropriate methods made available by [[UBFormClient]].
+## Changing the colors
+All the colors can be changed using the appropriate methods made available by [[UBFormClient]].
 
 There are two way of setting a color:
 
-**With a colour from the android resources using:**
+**With a color from the android resources using:**
 * setHeaderColorRes
 * setHeaderTextColorRes
 * setErrorColorRes
