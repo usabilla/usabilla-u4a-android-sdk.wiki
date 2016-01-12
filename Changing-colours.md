@@ -21,7 +21,7 @@ All the colours can be changed using the appropriate methods made available by [
 
 There are two way of setting a color:
 
-**With a colour from the android resources using**
+**With a colour from the android resources using:**
 * setHeaderColorRes
 * setHeaderTextColorRes
 * setErrorColorRes
@@ -31,7 +31,7 @@ There are two way of setting a color:
 * setTextOnAccentColorRes
 * setBackgroundColorRes
 
-**Or directly using a color int using**
+**Or directly using a color int using:**
 * setHeaderColor
 * setHeaderTextColor
 * setErrorColor
