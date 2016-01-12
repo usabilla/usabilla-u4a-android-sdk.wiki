@@ -47,3 +47,15 @@ The icons drawable will be selected from one of the two lists according to its s
             invalidEmoticons.printStackTrace();
      }
 ```
+
+##Custom star in Rating Bar
+
+You can change the appearance of the star in the Android Rating Bar by calling `setCustomRatingBarDrawable` passing two drawables.
+The first will be the background of the unselected star, the second the actual star.
+
+```
+   Drawable background, progress;
+
+   UBFormClient client = new UBFormClient(this)
+                    .setCustomRatingBarDrawable(background, progress);
+```
