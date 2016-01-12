@@ -1,4 +1,4 @@
-#Colour groups
+##Colour groups
 
 All the elements of the feedback from have been divided in groups based on their role in the interface.
 Changing a group colour will affect all the elements of said group.
@@ -17,4 +17,4 @@ The following image displays an example of how the elements are grouped.
 
 
 ## Changing the colours
-All the colours can be changed using the appropriate methods made available by [[UBFormClient]]. There are two
+All the colours can be changed using the appropriate methods made available by [[UBFormClient]]. There are two way of setting a color
