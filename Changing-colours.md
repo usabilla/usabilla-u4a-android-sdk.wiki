@@ -11,3 +11,10 @@ The groups are and the element they affect are:
 4. **Accent colour**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
 5. **Text on accent colour**: Changes the colour of the text displayed over elements with Accent colour background, such as selected buttons.
 6. **Hint colour**: Changes the colour of hint elements such as placeholders and text boxes.
+7. **Background colour**: Changes the colour of the background.
+
+The following image displays an example of how the elements are grouped.
+
+
+## Changing the colours
+All the colours can be changed using the appropriate methods made available by [[UBFormClient]]. There are two
