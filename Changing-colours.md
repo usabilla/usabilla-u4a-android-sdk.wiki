@@ -5,9 +5,9 @@ Changing a group colour will affect all the elements of said group.
 
 The groups are and the element they affect are:
 
-1. Primary text colour: Changes the colour of all the main text in the form, such as titles, user input and icon colours.
-2. Header colour: Changes the colour of the action bar and the footer.
-3. Header text colour: Changes the colour of the text displayed on the element with a Header colour background.
-4. Accent colour: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
-5. Text on accent colour: Changes the colour of the text displayed over elements with Accent colour background, such as selected buttons.
-6. Hint colour: Changes the colour of hint elements such as placeholders and text boxes.
+1. **Primary text colour**: Changes the colour of all the main text in the form, such as titles, user input and icon colours.
+2. **Header colour**: Changes the colour of the action bar and the footer.
+3. **Header text colour**: Changes the colour of the text displayed on the element with a Header colour background.
+4. **Accent colour**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
+5. **Text on accent colour**: Changes the colour of the text displayed over elements with Accent colour background, such as selected buttons.
+6. **Hint colour**: Changes the colour of hint elements such as placeholders and text boxes.
