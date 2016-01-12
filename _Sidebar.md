@@ -4,7 +4,7 @@
 
 **Styling your form**
 
-* [[Changing colours]]
+* [[Changing colors]]
 * [[Changing fonts]]
 * [[Custom drawables]]
 
