@@ -2,7 +2,7 @@
 * [[Create the form online]]
 * [[Integrate the SDK]]
 
-**Customisation**
+**Styling your form**
 
 * [[Changing colours]]
 * [[Changing fonts]]
