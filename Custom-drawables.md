@@ -1,10 +1,34 @@
 ## Custom Emoticons
 It is possible to use custom drawables instead of the one provided natively in the SDK.
-You can either:
-* Provide five images that will be used instead of the Usabilla's default emoticons. The images will be displayed with an alpha value of 0.5 when unselected, and with an alpha value of 1 when selected.
-* Provide ten images, divided in two list of five. Five for the selected and five for the unselected version of the icon.
 
-You must provide the drawables in an ordinated list as such:
+To do so, you must provide a list (or two, depending on what you want to achieve) of five drawables that will be used instead of the Usabilla's default emoticons.
+The element 0 will be the lowest or leftmost item, while the 5th element will be the highest or rightmost.
+The SDK will raise an exception if one or more element are invalid.
+
+### Provide only the selected version
+You can provide only one list containing the selected version of the icons.
+
+The images will be displayed with an alpha value of 0.5 when unselected, and with an alpha value of 1 when selected.
+
+
+```
+     List<Drawable> selected = new ArrayList<>();
+     for (int i=0; i < 5; i++) {
+       selected.add(getResources().getDrawable(R.drawable.enabledSmile));
+     }
+
+     try {
+            //To set only one version of the emoticons
+            client.setCustomEmoticons(selected);
+     } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
+            invalidEmoticons.printStackTrace();
+     }
+```
+
+### Provide both the selected and unselected version
+You can provide two lists containing the selected and the unselected version of the icons.
+
+The icons drawable will be selected from one of the two lists according to its state.
 ```
      List<Drawable> selected = new ArrayList<>();
      for (int i=0; i < 5; i++) {
@@ -17,12 +41,9 @@ You must provide the drawables in an ordinated list as such:
      }
 
      try {
-            //To set only one version of the emoticons
-            client.setCustomEmoticons(selected);
             //To set both version of the emoticons
             client.setCustomEmoticons(selected, unselected);
      } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
             invalidEmoticons.printStackTrace();
      }
 ```
-The element 0 will be the lowest or leftmost item, while the 5th element will be the highest or rightmost.
