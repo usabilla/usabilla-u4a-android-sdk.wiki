@@ -6,7 +6,7 @@ In your gradle files
 * Make sure `jcenter()` is included in your repositories.
 * Add compile `com.usabilla.sdk:ubform:2.0.3` to the dependencies of your gradle build script.
 
-## Inside the app
+## In the code
 
 * Import the SDK in your activity using `import com.usabilla.sdk.ubform.UBFormClient;`
 * Initialise the UbFormClient in the `onCreate()` method of your activity.
