@@ -6,20 +6,23 @@ You can either:
 
 You must provide the drawables in an ordinated list as such:
 ```
-List<Drawable> selected = new ArrayList<>();
-        for (int i=0; i < 5; i++) {
-            selected.add(getResources().getDrawable(R.drawable.mood_4));
-        }
+     List<Drawable> selected = new ArrayList<>();
+     for (int i=0; i < 5; i++) {
+       selected.add(getResources().getDrawable(R.drawable.enabledSmile));
+     }
 
-        List<Drawable> unselected = new ArrayList<>();
-        for (int i=0; i < 5; i++) {
-            unselected.add(getResources().getDrawable(R.drawable.mood_1));
-        }
+     List<Drawable> unselected = new ArrayList<>();
+     for (int i=0; i < 5; i++) {
+       unselected.add(getResources().getDrawable(R.drawable.disabledSmile));
+     }
 
-        try {
+     try {
+            //To set only one version of the emoticons
+            client.setCustomEmoticons(selected);
+            //To set both version of the emoticons
             client.setCustomEmoticons(selected, unselected);
-        } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
+     } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
             invalidEmoticons.printStackTrace();
-        }
+     }
 ```
 The element 0 will be the lowest or leftmost item, while the 5th element will be the highest or rightmost.
