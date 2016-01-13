@@ -1,7 +1,7 @@
 ## Gradle instruction
 
 The Usabilla SDK are currently served through JCenter.
-In your gradle files
+In your gradle files,
 
 * Make sure `jcenter()` is included in your repositories.
 * Add compile `com.usabilla.sdk:ubform:2.0.3` to the dependencies of your gradle build script.
