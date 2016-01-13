@@ -45,7 +45,7 @@ Make sure to always use the correct method based on your input parameter, otherw
 A warning will be displayed if you accidentally use the wrong method.
 
 
-You can chain configuration method and configure your form during the initialisation as follow
+You can chain configuration method and configure your form during the initialization as follows
 ```
 UBFormClient client = new UBFormClient(this)
                    .setPrimaryTextColor(Color.parseColor("#FFFFFF"))
