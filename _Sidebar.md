@@ -7,5 +7,3 @@
 * [[Changing colors]]
 * [[Changing fonts]]
 * [[Custom drawables]]
-
-**Known bugs and issues**
