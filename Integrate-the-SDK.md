@@ -27,9 +27,7 @@ public class MainActivity{
         setContentView(R.layout.activity_main);
 
         client = new UBFormClient(this);
-        //Open the feedback form on device shake
-        client.setShakeFeedbackForm("AppID");
-
+       
         this.findViewById(R.id.feedbackButton).setOnClickListener(new Button.OnClickListener() {
             public void onClick(View v) {
                 client.takeScreenshot();
@@ -56,6 +54,11 @@ public class MainActivity{
 In order to attach a screenshot to the feedback item you can either:
 * Let our SDK generate it for you by calling `client.takeScreenshot()`
 * Take a screenshot of a particular view using `client.takeScreenshot(view)`
+
+### Shake Listener
+You can set the form to automatically open when the user shakes his device using
+
+`client.setShakeFeedbackForm("AppID");`
 
 ### Custom variables
 You can pass along custom variables that will be attached to the feedback users send.
