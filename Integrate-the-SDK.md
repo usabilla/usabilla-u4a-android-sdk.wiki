@@ -71,7 +71,7 @@ Currently custom variables are represented by a JSON object attached to the acti
     } catch (JSONException e) {
         // WHOPS
     }
-    openFeedbackForm(AppId, customVars)
+    openFeedbackForm(AppID, customVars)
 ```
 
 ## ProGuard 
