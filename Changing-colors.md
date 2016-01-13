@@ -1,6 +1,6 @@
 ##Color groups
 
-All the elements of the feedback from have been divided in groups based on their role in the interface.
+All the elements of the feedback form have been divided in groups based on their role in the interface.
 Changing a group color will affect all the elements of said group.
 
 The groups are and the element they affect are:
