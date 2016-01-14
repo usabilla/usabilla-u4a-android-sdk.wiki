@@ -11,7 +11,8 @@ The groups and the element they affect are:
 4. **Accent color**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
 5. **Text on accent color**: Changes the color of the text displayed over elements with Accent color background, such as selected buttons.
 6. **Hint color**: Changes the color of hint elements such as placeholders and text boxes.
-7. **Background color**: Changes the color of the background.
+7. **Error color:** Changes the color that highlights fields containing errors.
+8. **Background color**: Changes the color of the background.
 
 The following image displays an example of how the elements are grouped.
 
