@@ -3,7 +3,7 @@
 All the elements of the feedback form have been divided in groups based on their role in the interface.
 Changing a group color will affect all the elements of said group.
 
-The groups are and the element they affect are:
+The groups and the element they affect are:
 
 1. **Primary text color**: Changes the color of all the main text in the form, such as titles, user input and icon colors.
 2. **Header color**: Changes the color of the action bar and the footer.
@@ -46,7 +46,7 @@ Make sure to always use the correct method based on your input parameter, otherw
 A warning will be displayed if you accidentally use the wrong method.
 
 
-You can chain configuration method and configure your form during the initialisation as follow
+You can chain configuration method and configure your form during the initialization as follows
 ```
 UBFormClient client = new UBFormClient(this)
                    .setPrimaryTextColor(Color.parseColor("#FFFFFF"))
