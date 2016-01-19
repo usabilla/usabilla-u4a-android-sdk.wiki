@@ -10,7 +10,7 @@ You can create as many forms as you want, each of them with its own App ID, and 
 
 [[Images/appId.png]]
 
-## Setting the elements
+## Configuring the fields
 
 Most of the appearance and behaviour of your form must be set using the web interface.
 
