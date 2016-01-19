@@ -4,7 +4,7 @@ The Usabilla SDK are currently served through JCenter.
 In your gradle files,
 
 * Make sure `jcenter()` is included in your repositories.
-* Add compile `com.usabilla.sdk:ubform:2.0.3` to the dependencies of your gradle build script.
+* Add compile `com.usabilla.sdk:ubform:2.1.+` to the dependencies of your gradle build script.
 
 ## In the code
 
@@ -14,7 +14,7 @@ In your gradle files,
 * Use `setShakeFeedbackForm` to automatically open the form if the device is shaken.
 * Remember to call `onResume` and `onPause` on the UbFormClient according to the state of your activity.
 
-
+This is an example of how your activity should look like:
 
 ```
 public class MainActivity{
@@ -51,8 +51,9 @@ public class MainActivity{
 ```
 
 ### Screenshot
+You can decide wether or not to attach a screenshot in your form.
 In order to attach a screenshot to the feedback item you can either:
-* Let our SDK generate it for you by calling `client.takeScreenshot()`
+* Let our SDK generate a screenshot of the currently displayed screen you by calling `client.takeScreenshot()`
 * Take a screenshot of a particular view using `client.takeScreenshot(view)`
 
 ### Shake Listener
