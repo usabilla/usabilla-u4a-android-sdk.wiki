@@ -1,5 +1,6 @@
 ## Custom Emoticons
-It is possible to use custom drawables instead of the one provided natively in the SDK.
+It is possible to use custom drawables instead of the one provided natively in the SDK.  
+These custom drawables must be set before the feedback is displayed to the user.
 
 To do so, you must provide a list (or two, depending on what you want to achieve) of five drawables that will be used instead of the Usabilla's default emoticons.
 The element 0 will be the lowest or leftmost item, while the 5th element will be the highest or rightmost.
