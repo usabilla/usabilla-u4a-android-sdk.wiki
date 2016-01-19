@@ -46,6 +46,7 @@ There are two way of setting a color:
 Make sure to always use the correct method based on your input parameter, otherwise the form will crash.
 A warning will be displayed if you accidentally use the wrong method.
 
+All customization methods must be called before the form view is displayed. Those called after will take place only when the form UI is refreshed (ex. closing and reopening the form).
 
 You can chain configuration method and configure your form during the initialization as follows
 ```
@@ -56,3 +57,9 @@ UBFormClient client = new UBFormClient(this)
                    .setAccentColorRes(R.color.accent)
                    .setBackgroundColorRes(R.color.background_color);
 ```
+
+or you can also do it whenever you want in your code.
+
+Although it is possible to instantiate more than one object of UBFormClient, the object holding the theme configuration is shared between all instances, therefore it is not possible to customize two form differently at the same time.   
+If you wish to do so, switch back and forth between two set of customization methods before displaying the form.
+
