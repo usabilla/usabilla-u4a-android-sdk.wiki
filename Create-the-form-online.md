@@ -1,3 +1,4 @@
+## Create the form
 The first step to start gathering user feedback using Usabilla is to create a feedback form in our web interface.  
 Using our web interface you will be able to create and customize your form to fit seamlessly into your app.  
 
@@ -9,3 +10,15 @@ You can create as many forms as you want, each of them with its own App ID, and 
 
 [[Images/appId.png]]
 
+## Setting the elements
+
+Most of the appearance and behaviour of your form must be set using the web interface.
+
+Things like:
+* Chose wether an element is optional or mandatory.
+* Chose between emoticons or star rating.
+* Chose wether to use buttons or a slider for the NPS rating.
+* Set the text that appears throughout the form.
+* Specify the order of the fields in the form.
+
+can only be done in the web interface.
