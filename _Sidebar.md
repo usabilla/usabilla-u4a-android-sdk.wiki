@@ -7,3 +7,4 @@
 * [[Changing colors]]
 * [[Changing fonts]]
 * [[Custom drawables]]
+* [[Custom variables]]
