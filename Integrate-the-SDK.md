@@ -61,20 +61,6 @@ You can set the form to automatically open when the user shakes his device using
 
 `client.setShakeFeedbackForm("AppID");`
 
-### Custom variables
-You can pass along custom variables that will be attached to the feedback users send.
-Currently custom variables are represented by a JSON object attached to the activity intent as extra:
-```
-    JSONObject customVars = new JSONObject();
-    try {
-        customVars.put("user", "mario");
-        customVars.put("uid", 12345);
-    } catch (JSONException e) {
-        // WHOPS
-    }
-    openFeedbackForm(AppID, customVars)
-```
-
 ## ProGuard 
 If you are using Proguard, add the following line to your configuration
 ```
