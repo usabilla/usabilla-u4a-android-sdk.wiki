@@ -15,9 +15,9 @@ You can create as many forms as you want, each of them with its own App ID, and 
 Most of the appearance and behaviour of your form must be set using the web interface.
 
 Things like:
-* Chose wether an element is optional or mandatory.
-* Chose between emoticons or star rating.
-* Chose wether to use buttons or a slider for the NPS rating.
+* Choose wether an element is optional or mandatory.
+* Choose between emoticons or star rating.
+* Choose wether to use buttons or a slider for the NPS rating.
 * Set the text that appears throughout the form.
 * Specify the order of the fields in the form.
 
