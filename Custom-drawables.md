@@ -25,7 +25,7 @@ The images will be displayed with an alpha value of 0.5 when unselected, and wit
 
      try {
             //To set only one version of the emoticons
-            client.setCustomEmoticons(selected);
+            client.setCustomEmoticons(selected, null);
      } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
             invalidEmoticons.printStackTrace();
      }
@@ -53,6 +53,19 @@ The icons drawable will be selected from one of the two lists according to its s
             invalidEmoticons.printStackTrace();
      }
 ```
+
+### Remove previously set drawables
+To restore the drawables to the default ones, simply call 
+```
+try {
+            //To set both version of the emoticons
+            client.setCustomEmoticons(null, null);
+     } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
+            invalidEmoticons.printStackTrace();
+     }
+```
+Passing null as parameteres.
+
 
 ##Custom star in Rating Bar
 **Customisation of the rating bar is only available on Android version 21 or later**
