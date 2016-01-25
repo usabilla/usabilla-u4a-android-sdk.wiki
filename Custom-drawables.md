@@ -1,5 +1,7 @@
 In the web interface you can choose wether to show five emoticons or a more classical star rating to the user. Here are the instructions on how to customize both the emoticons and the stars.
 
+**We recommend using square images, 60 dp high, with transparent background.**
+
 ## Custom Emoticons
 It is possible to use custom drawables instead of the one provided natively in the SDK.  
 These custom drawables must be set before the feedback is displayed to the user.
