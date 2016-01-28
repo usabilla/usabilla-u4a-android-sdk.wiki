@@ -1,6 +1,7 @@
 **Installation**
 * [[Create the form online]]
 * [[Integrate the SDK]]
+* [[Play Store Rating]]
 
 **Customizations**
 
