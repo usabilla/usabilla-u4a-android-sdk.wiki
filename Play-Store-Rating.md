@@ -6,4 +6,5 @@ This invitation will only be showed if:
 * The user gave a positive rating (4-5 / 5) the Usabilla feedback form.
 * You have enabled this feature using `client.enablePlayStoreRedirect(true);`
 
-The Play Store application showed will be the one hosting the Usabilla SDK.
+The Play Store application showed will be the one hosting the Usabilla SDK.   
+This feature is disabled by default.
