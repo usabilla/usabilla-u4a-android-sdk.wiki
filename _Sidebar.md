@@ -8,3 +8,4 @@
 * [[Changing fonts]]
 * [[Custom drawables]]
 * [[Custom variables]]
+* [[Localization]]
