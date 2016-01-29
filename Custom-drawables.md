@@ -2,7 +2,8 @@ In the web interface you can choose wether to show five emoticons or a more clas
 
 **We recommend using square images, 60 dp high, with transparent background.  
 For best results, leave a few transparent pixels around the actual icon.  
-Do not use xml generated drawables, use only reference to .png drawables resources.**
+Do not use xml generated drawables, use only reference to .png drawables resources.
+Always remember to provide different version of the image for different screen densities**
 
 ## Custom Emoticons
 It is possible to use custom drawables instead of the one provided natively in the SDK.  
@@ -72,13 +73,11 @@ Passing null as parameteres.
 **Customisation of the rating bar is only available on Android version 21 or later**
 
 
-You can change the appearance of the star in the Android Rating Bar by calling `setCustomRatingBarDrawable` and passing two drawables.
-The first will be the background of the unselected star, the second the actual star.
+You can change the appearance of the star in the Android Rating Bar by calling `setCustomRatingBarDrawable` and passing two drawable resources.
+The first will be the background of the unselected star, the second the actual star:
+```
+   UBFormClient client = new UBFormClient(this)
+                    .setCustomRatingBarDrawable(R.drawable.ic_starOff, R.drawable.ic_starOn);
+```
 
 Keep in mind that, in order to see a Rating Bar in your form, you must first enable it in the [Usabilla for App](https://app.usabilla.com/member/apps/) page.
-```
-   Drawable background, progress;
-
-   UBFormClient client = new UBFormClient(this)
-                    .setCustomRatingBarDrawable(background, progress);
-```
