@@ -2,7 +2,7 @@ In the web interface you can choose wether to show five emoticons or a more clas
 
 **We recommend using square images, 60 dp high, with transparent background.  
 For best results, leave a few transparent pixels around the actual icon.  
-Do not use xml generated drawables, use only reference to .png drawables resources.
+Do not use xml generated drawables, use only reference to .png drawables resources.   
 Always remember to provide different version of the image for different screen densities**
 
 ## Custom Emoticons
