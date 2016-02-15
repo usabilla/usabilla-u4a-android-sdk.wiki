@@ -55,6 +55,11 @@ You can decide wether or not to attach a screenshot in your form.
 In order to attach a screenshot to the feedback item you can either:
 * Let our SDK generate a screenshot of the currently displayed screen you by calling `client.takeScreenshot()`
 * Take a screenshot of a particular view using `client.takeScreenshot(view)`
+* Specify a custom image to be used as screenshot using `client.setCustomScreenshot(bitmap);`
+
+By default, the user can remove any screenshot attached to the feedback form.  
+You can force the user to submit a screenshot in his feedback form by calling `client.forceScreenshotSubmission(true);`.   
+
 
 ### Shake Listener
 You can set the form to automatically open when the user shakes his device using
