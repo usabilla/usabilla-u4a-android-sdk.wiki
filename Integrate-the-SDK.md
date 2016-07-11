@@ -66,6 +66,11 @@ You can set the form to automatically open when the user shakes his device using
 
 `client.setShakeFeedbackForm("AppID");`
 
+if you would also like the SDK to take a screenshot when the user shakes the device, you can use   
+
+`client.setShakeFeedbackForm("AppID", true);`
+
+
 ## ProGuard 
 If you are using Proguard, add the following line to your configuration
 ```
