@@ -5,14 +5,13 @@ Changing a group color will affect all the elements of said group.
 
 The groups and the element they affect are:
 
-1. **Primary text color**: Changes the color of all the main text in the form, such as titles, user input and icon colors.
-2. **Header color**: Changes the color of the action bar and the footer.
-3. **Header text color**: Changes the color of the text displayed on the element with a Header color background.
-4. **Accent color**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
-5. **Text on accent color**: Changes the color of the text displayed over elements with Accent color background, such as selected buttons.
-6. **Hint color**: Changes the color of hint elements such as placeholders and text boxes.
-7. **Error color:** Changes the color that highlights fields containing errors.
-8. **Background color**: Changes the color of the background.
+1. **Title color**: Changes the color of all the question titles.
+2. **Accent color**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
+3. **Text color**: Changes the color of the general text, such as user input, paragraphs, checkboxes etc.
+4. **Error color:** Changes the color that highlights fields containing errors.
+5. **Background color**: Changes the color of the background.
+6. **Text on accent color**: Changes the color of the text displayed over elements with Accent color background, such as selected buttons.
+
 
 The following image displays an example of how the elements are grouped.
 
