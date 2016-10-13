@@ -16,7 +16,7 @@ The groups and the element they affect are:
 
 The following image displays an example of how the elements are grouped.
 
-[[Images/wikiapp.jpg]]
+[[Images/wikiapp.png]]
 
 ## Changing the colors
 All the colors can be changed using the appropriate methods made available by [[UBFormClient]].
