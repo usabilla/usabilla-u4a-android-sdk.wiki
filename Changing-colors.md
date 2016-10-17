@@ -27,13 +27,13 @@ obtained with `ThemeConfig themeConfig = form.getThemeConfig();`
 
 
 ```
- @Override
-    public void formLoadedSuccessfully(Form form, boolean active) {
+@Override
+public void formLoadedSuccessfully(Form form, boolean active) {
         ThemeConfig themeConfig = form.getThemeConfig();
         form.getThemeConfig().setFont("MiloOT.otf", getApplicationContext());
         form.getThemeConfig().setBackgroundColor(getResources().getColor(R.color.background));
         form.getThemeConfig().setCustomRatingBarDrawable(R.drawable.ic_catoff45dp,R.drawable.ic_caton45dp, getApplicationContext());
-    }
+}
 ```
 
 The setters are
