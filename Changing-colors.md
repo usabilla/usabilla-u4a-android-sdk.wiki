@@ -22,8 +22,19 @@ All the colors can be changed in the Usabilla web interface, during the editing 
 
 Colors can also be changed in the SDK, although they will permanently override those set in the web interface.
 
-Colors can be changed by editing the ThemeConfig object of the form during the 'formLoadedSucesfully' callback
+Colors can be changed by editing the ThemeConfig object of the form during the `formLoadedSucesfully` callback
 obtained with `ThemeConfig themeConfig = form.getThemeConfig();`
+
+
+```
+ @Override
+    public void formLoadedSuccessfully(Form form, boolean active) {
+        ThemeConfig themeConfig = form.getThemeConfig();
+        form.getThemeConfig().setFont("MiloOT.otf", getApplicationContext());
+        form.getThemeConfig().setBackgroundColor(getResources().getColor(R.color.background));
+        form.getThemeConfig().setCustomRatingBarDrawable(R.drawable.ic_catoff45dp,R.drawable.ic_caton45dp, getApplicationContext());
+    }
+```
 
 The setters are
 * setErrorColor
