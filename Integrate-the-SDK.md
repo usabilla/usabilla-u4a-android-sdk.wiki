@@ -12,6 +12,8 @@ In your gradle files,
 * Implement the `UBFormInterface` in your activity or fragment
 * Call `openFeedbackForm` passing your Form ID to show the form you created in the web interface.
 * The SDK will return an instance of `Form`, which is a subclass of `android.support.v4.app.Fragment`
+
+ 
 This is an example of how your activity should look like:
 
 ```
