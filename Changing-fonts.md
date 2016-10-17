@@ -1,4 +1,4 @@
-It is possible to change the font of the feedback form using the method `setFont` made available in [[UBFormClient]].
+It is possible to change the font of the feedback form using the method `setFont` on the desired form ThemeConfig  object.
 
 
 ```
