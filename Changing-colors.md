@@ -19,7 +19,7 @@ The following image displays an example of how the elements are grouped.
 
 ## Changing the colors
 All the colors can be changed in the Usabilla web interface, during the editing of any form.
-
+**Color customisation from the web interface is available only from v3.0**
 Colors can also be changed in the SDK, although they will permanently override those set in the web interface.
 
 Colors can be changed by editing the ThemeConfig object of the form during the `formLoadedSucesfully` callback
