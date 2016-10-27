@@ -20,4 +20,6 @@ The default string resource file is the following:
 <string name="usa_thank_you_title_default">Thanks!</string>
 <string name="usa_submit_text">Submit</string>
 <string name="usa_rate_on_play_store">Rate on the play store</string>
+<string name="usa_close_form">Close</string>
+
 ```
