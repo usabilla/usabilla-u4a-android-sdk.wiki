@@ -9,17 +9,16 @@ You can do so by providing a string with the same name in your main application 
 The default string resource file is the following:
 ```
 //Default usabilla english localisation
-<string name="usa_dialog_saving">Saving data</string>
-<string name="usa_fix_errors">Please fix the errors in red</string>
-<string name="usa_screenshot_title">Screenshot (optional)</string>
-<string name="usa_gallery_title">Select a Picture</string>
-<string name="usa_loading_dialog">Loading</string>
-<string name="usa_thank_you_dialog_more_feedback">Give more feedback</string>
-<string name="usa_thank_you_dialog_done">Done</string>
-<string name="usa_thank_you_text_default">Thank you for sharing your feedback with us.</string>
-<string name="usa_thank_you_title_default">Thanks!</string>
-<string name="usa_submit_text">Submit</string>
-<string name="usa_rate_on_play_store">Rate on the play store</string>
-<string name="usa_close_form">Close</string>
+
+    <string name="usa_fix_errors">Please fix the errors</string>
+    <string name="usa_screenshot_title">Screenshot (optional)</string>
+    <string name="usa_screenshot_message">Add screenshot</string>
+    <string name="usa_gallery_title">Select a Picture</string>
+    <string name="usa_thank_you_dialog_more_feedback">Give more feedback</string>
+    <string name="usa_rate_on_play_store">Rate on the play store</string>
+    <string name="usa_toolbar_continue">Continue</string>
+    <string name="usa_close_form">Close</string>
+    <string name="usa_submit_text">Submit</string>
+
 
 ```
