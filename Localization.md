@@ -9,10 +9,13 @@ You can do so by providing a string with the same name in your main application 
 The default string resource file is the following:
 ```
 //Default usabilla english localisation
-
+    <!-- Error that appears under the title -->
     <string name="usa_field_error">Please check this field</string>
+    <!-- General error (overridden by web configuration) -->
     <string name="usa_fix_errors">Please fix the errors</string>
+    <!-- Title for the screenshot component -->
     <string name="usa_screenshot_title">Screenshot (optional)</string>
+    <!-- Add screenshot text -->
     <string name="usa_screenshot_message">Add screenshot</string>
     <string name="usa_gallery_title">Select a Picture</string>
     <string name="usa_thank_you_dialog_more_feedback">Give more feedback</string>
