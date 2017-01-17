@@ -10,6 +10,7 @@ The default string resource file is the following:
 ```
 //Default usabilla english localisation
 
+    <string name="usa_field_error">Please check this field</string>
     <string name="usa_fix_errors">Please fix the errors</string>
     <string name="usa_screenshot_title">Screenshot (optional)</string>
     <string name="usa_screenshot_message">Add screenshot</string>
@@ -19,6 +20,5 @@ The default string resource file is the following:
     <string name="usa_toolbar_continue">Continue</string>
     <string name="usa_close_form">Close</string>
     <string name="usa_submit_text">Submit</string>
-
 
 ```
