@@ -14,3 +14,6 @@ It is also possible to customise the font size calling the following methods on 
 - `setTitleFontSize(int titleFontSize)` sets the font size of the questions titles.
 - `setTextFontSize(int textFontSize)` sets the general font size of the form (user input, paragraphs, placeholder, checkboxes ecc.).
 - `setMiniFontSize(int miniFontSize)` sets the font size of small labels, such as those below a slider.
+
+
+You can choose whether or not the titles will be displayed using a bold font setting `form.getThemeConfig().setTitlesInBold(false);`
