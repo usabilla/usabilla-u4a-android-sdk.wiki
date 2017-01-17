@@ -13,4 +13,4 @@ It is also possible to customise the font size calling the following methods on 
 
 - `setTitleFontSize(int titleFontSize)` sets the font size of the questions titles.
 - `setTextFontSize(int textFontSize)` sets the general font size of the form (user input, paragraphs, placeholder, checkboxes ecc.).
-- `setMiniTextSize(int miniTextSize)` sets the font size of small labels, such as those below a slider.
+- `setMiniFontSize(int miniFontSize)` sets the font size of small labels, such as those below a slider.
