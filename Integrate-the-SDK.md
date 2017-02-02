@@ -1,12 +1,18 @@
-## Gradle instruction
 
-The Usabilla SDK are currently served through JCenter.
-In your gradle files,
+## Gradle instructions
+The Usabilla SDK are currently served through [JCenter](https://bintray.com/usabilla/maven/ubform/view):
+- make sure `jcenter()` is included in your repositories
+- add `compile 'com.usabilla.sdk:ubform:3.3.+'` to the dependencies of your gradle build script.
 
-* Make sure `jcenter()` is included in your repositories.
-* Add compile `com.usabilla.sdk:ubform:3.0` to the dependencies of your gradle build script.
+## Manual instructions
+Download the packaged `.aar` library and include it in your project according to the IDE of your choice.
 
-## In the code
+## How to get started
+### On the web
+- Create a new app on your [Usabilla](https://app.usabilla.com/member/) Live for Apps section.
+- Copy th AppId from the app you wish to use in your SDK.
+
+### In the code
 
 * Import the SDK in your activity using `import com.usabilla.sdk.ubform.UBFormClient;`
 * Implement the `UBFormInterface` in your activity or fragment
@@ -19,23 +25,24 @@ This is an example of how your activity should look like:
 ```
 public class MainActivity implements UBFormInterface {
 
-    private UBFormClient client;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
         UBFormClient.initClient(getApplicationContext());
-
-             UBFormClient.loadFeedbackForm("57adda5864ad10cab9875b91", getApplicationContext(), MainActivity.this);
+        UBFormClient.loadFeedbackForm("FORM ID", getApplicationContext(), MainActivity.this);
 
     }
 
-  @Override
+    //This will be called when the form has finished loading and is ready to be displayed
+    @Override
     public void formLoadedSuccessfully(Form form, boolean b) {
        //your code
     }
 
+    //This will be called in case the form ID was not found in our server or there was some kind of error during the request
+    //It will return a default form
     @Override
     public void formFailedLoading(Form form) {
       //your code
@@ -49,15 +56,13 @@ public class MainActivity implements UBFormInterface {
 }
 ```
 
-### Screenshot
+## Screenshot
 You can decide wether or not to attach a screenshot in your form.
 In order to attach a screenshot to the feedback item you can either:
 * Let our SDK generate a screenshot of the currently displayed screen you by calling `client.takeScreenshot()`
 * Take a screenshot of a particular view using `UBFormClient.takeScreenshot(view)`
 * Specify a custom image to be used as screenshot using `UBFormClient.setCustomScreenshot(bitmap);`
 
-By default, the user can remove any screenshot attached to the feedback form.  
-You can force the user to submit a screenshot in his feedback form by calling `UBFormClient.setIsScreenshotForced(true);`.   
 
 ## Communication with the App 
 The SDK communicates with the main app trough broadcasts.
@@ -66,12 +71,13 @@ Specifically, the SDK will send out these broadcasts:
 - `"com.usabilla.redirectToPlayStore"` when the user wants to open the Play Store on the app's page
 
 ## External Navigation
-It is possible to hide the default navigation and cancel button in the SDK and provide your own (ex. in the action bar).
+It is possible to hide the default navigation and cancel button in the SDK and provide your own (ex. in the action bar). 
 
- To do so you must:
+To do so you must:
 - set `form.hideDefaultNavigationButton(true);`  and `form.hideCancelButton(true);`
 - call `form.getTextForMainButton()` to get the text for your navigation button.
 - when the user presses your navigation button, call `form.navigationButtonPushed()`. This method will also return the text for the navigation button (it could change from "Next" to "Submit")
+
 
 
 ## ProGuard 
