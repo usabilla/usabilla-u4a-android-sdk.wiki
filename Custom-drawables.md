@@ -20,53 +20,45 @@ The images will be displayed with an alpha value of 0.5 when unselected, and wit
 
 
 ```
-     List<Drawable> selected = new ArrayList<>();
-     for (int i=0; i < 5; i++) {
-       selected.add(getResources().getDrawable(R.drawable.enabledSmile));
-     }
+    @Override
+    public void formLoadedSuccessfully(Form form, boolean active) {
 
+     //Create an array of five elements, 
+     int[] on = new int[5];
+     on[0]= R.drawable.ic_on;
+     ...
+     
      try {
-            //To set only one version of the emoticons
-            client.setCustomEmoticons(selected, null);
-     } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
+            form.getThemeConfig().setCustomEmoticons(on, null);
+        } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
             invalidEmoticons.printStackTrace();
-     }
+        }
+    }
 ```
 
 ### Provide both the selected and unselected version
 You can provide two lists containing the selected and the unselected version of the icons.
 
 The icons drawable will be selected from one of the two lists according to its state.
+
 ```
-     List<Drawable> selected = new ArrayList<>();
-     for (int i=0; i < 5; i++) {
-       selected.add(getResources().getDrawable(R.drawable.enabledSmile));
-     }
+    @Override
+    public void formLoadedSuccessfully(Form form, boolean active) {
 
-     List<Drawable> unselected = new ArrayList<>();
-     for (int i=0; i < 5; i++) {
-       unselected.add(getResources().getDrawable(R.drawable.disabledSmile));
-     }
-
+     //Create an array of five elements, 
+     int[] on = new int[5];
+     on[0]= R.drawable.ic_on;
+     ...
+     //Optionally, another array of 5 drawables for the unselected version
+     int[] off = new int[5];
+     ...
      try {
-            //To set both version of the emoticons
-            client.setCustomEmoticons(selected, unselected);
-     } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
+            form.getThemeConfig().setCustomEmoticons(on, off);
+        } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
             invalidEmoticons.printStackTrace();
-     }
+        }
+    }
 ```
-
-### Remove previously set drawables
-To restore the drawables to the default ones, simply call 
-```
-try {
-            //To set both version of the emoticons
-            client.setCustomEmoticons(null, null);
-     } catch (ThemeConfig.InvalidEmoticons invalidEmoticons) {
-            invalidEmoticons.printStackTrace();
-     }
-```
-Passing null as parameteres.
 
 
 ##Custom star in Rating Bar
@@ -76,8 +68,7 @@ Passing null as parameteres.
 You can change the appearance of the star in the Android Rating Bar by calling `setCustomRatingBarDrawable` and passing two drawable resources.
 The first will be the background of the unselected star, the second the actual star:
 ```
-   UBFormClient client = new UBFormClient(this)
-                    .setCustomRatingBarDrawable(R.drawable.ic_starOff, R.drawable.ic_starOn);
+      form.getThemeConfig().setCustomRatingBarDrawable(R.drawable.unselected, R.drawable.selected, getContext());
 ```
 
 Keep in mind that, in order to see a Rating Bar in your form, you must first enable it in the [Usabilla for App](https://app.usabilla.com/member/apps/) page.
