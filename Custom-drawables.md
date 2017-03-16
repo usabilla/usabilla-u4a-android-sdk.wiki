@@ -61,7 +61,8 @@ The icons drawable will be selected from one of the two lists according to its s
 ```
 
 
-##Custom star in Rating Bar
+## Custom star in Rating Bar
+ 
 **Customisation of the rating bar is only available on Android version 21 or later**
 
 
