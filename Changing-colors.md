@@ -15,7 +15,8 @@ The groups and the element they affect are:
 
 The following image displays an example of how the elements are grouped.
 
-[[Images/wikiapp.png]]
+[[Images/colors_apps_wiki_android1@2x.png]]
+[[Images/colors_apps_wiki_android2@2x.png]]
 
 ## Changing the colors
 All the colors can be changed in the Usabilla web interface, during the editing of any form.
